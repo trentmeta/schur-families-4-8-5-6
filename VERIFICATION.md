@@ -45,9 +45,11 @@ Proof checking, both (40,2) instances:
 clause encoding (`checker/finite.py`). Every case: clause-audited
 (`checker/audit_cnf.py`, audit PASS), external CaDiCaL UNSAT,
 drat-trim VERIFIED. Certificates (CNF.gz + DRAT.gz, 138 files including JSON summaries)
-ship in this repository as `certificates/finite-certificates.tar.gz`;
-extract it at the repository root (`tar -xzf
-certificates/finite-certificates.tar.gz`) to restore
+ship as `finite-certificates.tar.gz`, attached to
+[Release v1.0](https://github.com/trentmeta/schur-families-4-8-5-6/releases/tag/v1.0)
+(it is not in the repository tree). Download it into
+`certificates/`, then extract it at the repository root
+(`tar -xzf certificates/finite-certificates.tar.gz`) to restore
 `certificates/finite/`. Per-case s, t, u, N, result, and timings are
 then in `certificates/finite/all_finite.json` (58 cases, u<=35) and
 `certificates/finite/finite_ext.json` (10 cases, u=36..40).
@@ -77,7 +79,10 @@ Section 1) machine-checked with the independent bitset-DP verifier
   are reconciled in REDUCTION.md (seed-3 finite encoding stated
   explicitly; finite proofs are DRAT + drat-trim, symbolic proofs
   additionally have LRAT + lrat-check).
-- Hash binding: `SHA256SUMS.txt` covers every repository file;
+- Hash binding: `SHA256SUMS.txt` covers every repository file
+  (except itself) plus the Release v1.0 finite-certificates
+  archive at its download path,
+  `certificates/finite-certificates.tar.gz`;
   `LARGE_ARTEFACTS.sha256` binds the external CNFs and LRATs, so a
   regenerated CNF matching its hash is byte-identical to the proved
   instance.

@@ -145,8 +145,11 @@ UNSAT with verified DRAT/LRAT proofs (VERIFICATION.md).
 ## 3. Direct finite CNF for t <= u <= 40 (seed-3 encoding)
 
 For fixed u, N=Mu−1=23u−1. The finite artefacts, shipped as
-`certificates/finite-certificates.tar.gz` (extract at the repository
-root to restore `certificates/finite/`), use the seed-3 clause
+`finite-certificates.tar.gz` attached to
+[Release v1.0](https://github.com/trentmeta/schur-families-4-8-5-6/releases/tag/v1.0)
+(not in the repository tree; download it into `certificates/`,
+then extract at the repository root to restore
+`certificates/finite/`), use the seed-3 clause
 encoding implemented in
 `checker/finite.py`: variables col[n][i], n in [1,N], i in {1,2,3},
 exactly-one-colour clauses per n, plus, for each colour i with
@@ -190,6 +193,7 @@ Certificate package per family: encoder + this reduction, symbolic
 CNF (regenerable, hash-bound; see HOSTING.md) + DRAT proof in
 `certificates/symbolic/` checked by drat-trim and LRAT proof checked
 by lrat-check, clause audit re-deriving every clause family from
-Section 2, finite CNFs + DRAT proofs in `certificates/finite-certificates.tar.gz`
-checked by drat-trim, chi2 + lower-bound colourings checked by the
+Section 2, finite CNFs + DRAT proofs in `finite-certificates.tar.gz`
+(Release v1.0, downloaded into `certificates/`), checked by
+drat-trim, chi2 + lower-bound colourings checked by the
 independent colouring checker.

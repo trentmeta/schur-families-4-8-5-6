@@ -20,6 +20,13 @@ quick() {
   ./work/encoder sym 5 6 40 2 - --count-only
   echo "== one finite certificate audit (4,8) u=8, N=183 =="
   if [ ! -f certificates/finite/finite_48_8_183.cnf.gz ]; then
+    if [ ! -f certificates/finite-certificates.tar.gz ]; then
+      echo "Finite certificates archive not found."
+      echo "Download finite-certificates.tar.gz from Release v1.0:"
+      echo "  https://github.com/trentmeta/schur-families-4-8-5-6/releases/tag/v1.0"
+      echo "Place it in certificates/, then re-run ./run_all.sh quick"
+      exit 1
+    fi
     echo "extracting certificates/finite-certificates.tar.gz"
     tar -xzf certificates/finite-certificates.tar.gz
   fi

@@ -9,10 +9,14 @@ CNFs with drat-trim. The large files below are therefore archival
 convenience, not a requirement for checking the result. They are
 kept out of the git repository because GitHub blocks files over
 100 MiB in a repository. The finite-case certificates are not among
-these large artefacts: they ship in the repository as
-`certificates/finite-certificates.tar.gz` (extract at the repository
-root with `tar -xzf certificates/finite-certificates.tar.gz` to
-restore `certificates/finite/`).
+these large artefacts: they ship as `finite-certificates.tar.gz`,
+attached to
+[Release v1.0](https://github.com/trentmeta/schur-families-4-8-5-6/releases/tag/v1.0)
+(it is not in the repository tree; GitHub web upload rejects files
+of 25 MB or more). Download it into `certificates/`, then extract
+at the repository root with
+`tar -xzf certificates/finite-certificates.tar.gz` to restore
+`certificates/finite/`.
 
 ## The large files
 
