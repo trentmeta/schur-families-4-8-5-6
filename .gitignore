@@ -1,0 +1,6 @@
+*.cnf
+*.lrat
+encoder
+audit_cnf
+__pycache__/
+work/
