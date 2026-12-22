@@ -73,7 +73,7 @@ Full detail in `VERIFICATION.md`. Headlines:
 |---|---|---|---|
 | F(4,8,40,2) | 152,684 / 69,246,399 | UNSAT, 653 s | Kissat 4.0.5 |
 | F(5,6,40,2) | 150,822 / 67,947,588 | UNSAT, 1,363 s wall | Kissat 4.0.5 |
-| 68 finite cases | per case in the JSON summaries inside `certificates/finite-certificates.tar.gz` | all UNSAT | CaDiCaL |
+| 68 finite cases | per case in the JSON summaries inside `finite-certificates.tar.gz` (attached to [Release v1.0](https://github.com/trentmeta/schur-families-4-8-5-6/releases/tag/v1.0)) | all UNSAT | CaDiCaL |
 
 - Symbolic CNFs independently clause-audited (`code/audit_cnf.c`:
   family counts exact, 0 duplicate clauses).
@@ -87,7 +87,7 @@ Full detail in `VERIFICATION.md`. Headlines:
   binds it byte-for-byte to the proved instance.
 - Finite certificates (CNF.gz + DRAT.gz for all 68 cases, 138 files
   including the JSON summaries) ship as a single archive,
-  `certificates/finite-certificates.tar.gz`. Extract it at the
+  `finite-certificates.tar.gz`, attached to [Release v1.0](https://github.com/trentmeta/schur-families-4-8-5-6/releases/tag/v1.0) (it is not in the repository tree). Download it into `certificates/`, then extract it at the
   repository root to restore the `certificates/finite/` directory:
 
   ```sh
@@ -136,11 +136,11 @@ the instance to the certificate in this repository: the included
 DRAT proof can then be checked against the regenerated CNF with any
 DRAT checker.
 
-Finite cases: certificates are included in
-`certificates/finite-certificates.tar.gz`; extract it at the
+Finite cases: certificates are in
+`finite-certificates.tar.gz`, attached to [Release v1.0](https://github.com/trentmeta/schur-families-4-8-5-6/releases/tag/v1.0); download it into `certificates/`, then extract it at the
 repository root first (`tar -xzf
 certificates/finite-certificates.tar.gz`, which `./run_all.sh quick`
-also does automatically if needed). Checking is then `gunzip` +
+also does automatically if the archive is present). Checking is then `gunzip` +
 drat-trim per case, or regenerate with `checker/finite.py S T U N`
 where N = 23u−1. Recorded invocations, sizes, and timings are in
 `certificates/finite/all_finite.json` and
@@ -156,7 +156,7 @@ where N = 23u−1. Recorded invocations, sizes, and timings are in
 - `checker/` — independent colouring verifier, finite-case encoder
   and auditor, lower-bound constructor.
 - `certificates/symbolic/` — DRAT proofs for both symbolic instances.
-- `certificates/finite-certificates.tar.gz` — archive of the
+- `finite-certificates.tar.gz` (attached to [Release v1.0](https://github.com/trentmeta/schur-families-4-8-5-6/releases/tag/v1.0), not in the repository tree) — archive of the
   CNF.gz + DRAT.gz certificates for all 68 finite cases (138 files);
   extract at the repository root to restore `certificates/finite/`.
 - `colourings/` — base 2-colourings of [1,22] and sample lower-bound
