@@ -2,10 +2,13 @@
 
 Prepared with AI assistance.
 
-The finite certificates ship as
-`../certificates/finite-certificates.tar.gz`; extract it at the
-repository root (`tar -xzf certificates/finite-certificates.tar.gz`)
-to restore `../certificates/finite/` before using the paths below.
+The finite certificates ship as `finite-certificates.tar.gz`,
+attached to
+[Release v1.0](https://github.com/trentmeta/schur-families-4-8-5-6/releases/tag/v1.0)
+(not in the repository tree). Download it into `../certificates/`,
+then extract it at the repository root
+(`tar -xzf certificates/finite-certificates.tar.gz`) to restore
+`../certificates/finite/` before using the paths below.
 
 - `verify.py` — independent exact colouring verifier (bitset DP +
   witness reconstruction; brute-force cross-validation in
